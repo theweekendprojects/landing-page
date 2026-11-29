@@ -69,28 +69,28 @@ body {
 	display: block;
 }
 
-.btn {
+.btn:not(.puck-page *) {
 	border-radius: 100px;
 }
 
-.btn-primary {
+.btn-primary:not(.puck-page *) {
 	background: var(--color-brand);
 	color: var(--color-on-brand);
 	border: none;
 }
 
-.btn-primary:hover {
+.btn-primary:not(.puck-page *):hover {
 	background: var(--color-brand-hover);
 	box-shadow: 0 10px 20px rgba(20, 184, 166, 0.2);
 }
 
-.btn-secondary {
+.btn-secondary:not(.puck-page *) {
 	background: transparent;
 	border: 1px solid var(--color-border);
 	color: var(--color-text);
 }
 
-.btn-secondary:hover {
+.btn-secondary:not(.puck-page *):hover {
 	border-color: var(--color-brand);
 }
 

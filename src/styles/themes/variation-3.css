@@ -72,22 +72,22 @@ body {
 	color: var(--color-text);
 }
 
-.btn-primary {
+.btn-primary:not(.puck-page *) {
 	background: var(--color-brand);
 }
 
-.btn-primary:hover {
+.btn-primary:not(.puck-page *):hover {
 	background: var(--color-brand-hover);
 	box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
 }
 
-.btn-secondary {
+.btn-secondary:not(.puck-page *) {
 	background: #ffffff;
 	color: var(--color-brand);
 	border: 2px solid var(--color-border);
 }
 
-.btn-secondary:hover {
+.btn-secondary:not(.puck-page *):hover {
 	border-color: var(--color-brand);
 	background: var(--color-bg-subtle);
 }

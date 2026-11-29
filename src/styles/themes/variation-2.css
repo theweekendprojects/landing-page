@@ -101,26 +101,26 @@ body {
 	color: #67e8f9;
 }
 
-.btn {
+.btn:not(.puck-page *) {
 	border-radius: 999px;
 	font-weight: 700;
 }
 
-.btn-primary {
+.btn-primary:not(.puck-page *) {
 	background: var(--theme-gradient-1);
 	border: none;
 }
 
-.btn-primary:hover {
+.btn-primary:not(.puck-page *):hover {
 	box-shadow: 0 15px 30px rgba(6, 182, 212, 0.4);
 }
 
-.btn-secondary {
+.btn-secondary:not(.puck-page *) {
 	background: rgba(255, 255, 255, 0.08);
 	border: 2px solid rgba(6, 182, 212, 0.3);
 }
 
-.btn-secondary:hover {
+.btn-secondary:not(.puck-page *):hover {
 	background: rgba(255, 255, 255, 0.14);
 	border-color: rgba(6, 182, 212, 0.6);
 }

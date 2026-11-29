@@ -63,16 +63,16 @@ body {
 	color: #fdba74;
 }
 
-.btn-primary {
+.btn-primary:not(.puck-page *) {
 	background: var(--theme-gradient);
 	border: none;
 }
 
-.btn-primary:hover {
+.btn-primary:not(.puck-page *):hover {
 	box-shadow: 0 4px 12px rgba(249, 115, 22, 0.35);
 }
 
-.btn-secondary:hover {
+.btn-secondary:not(.puck-page *):hover {
 	border-color: var(--theme-accent);
 	background: rgba(192, 38, 211, 0.1);
 }

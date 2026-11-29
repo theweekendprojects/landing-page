@@ -82,21 +82,21 @@ body {
 	color: #c7d2fe;
 }
 
-.btn-primary {
+.btn-primary:not(.puck-page *) {
 	background: var(--theme-gradient);
 	border: none;
 }
 
-.btn-primary:hover {
+.btn-primary:not(.puck-page *):hover {
 	box-shadow: 0 10px 20px rgba(99, 102, 241, 0.35);
 }
 
-.btn-secondary {
+.btn-secondary:not(.puck-page *) {
 	background: rgba(255, 255, 255, 0.06);
 	border-color: rgba(255, 255, 255, 0.1);
 }
 
-.btn-secondary:hover {
+.btn-secondary:not(.puck-page *):hover {
 	background: rgba(255, 255, 255, 0.1);
 	border-color: rgba(255, 255, 255, 0.2);
 }
