@@ -5,7 +5,9 @@
 import Base from "../../layouts/Base.astro";
 import { getPublicPluginApiRouteHandler } from "emdash/plugin-utils";
 import {
+	DAISY_CALENDAR_RUNTIME,
 	DAISY_INTERACTIVE_RUNTIME,
+	pageNeedsCalendar,
 	pageNeedsRuntime,
 	renderPublicPage,
 	type PublicTheme,
@@ -41,6 +43,8 @@ const page = result.data as {
 const html = renderPublicPage(page.data, { theme });
 // Load the small browser script only when a block on this page needs it (modal, tabs, countdown...).
 const needsRuntime = pageNeedsRuntime(page.data);
+// The Calendar block's script (Cally, bundled with the plugin) is a module, loaded only with a calendar.
+const needsCalendar = pageNeedsCalendar(page.data);
 ---
 
 <Base title={page.title}>
@@ -48,4 +52,5 @@ const needsRuntime = pageNeedsRuntime(page.data);
 		<Fragment set:html={html} />
 	</main>
 	{needsRuntime && <script is:inline set:html={DAISY_INTERACTIVE_RUNTIME}></script>}
+	{needsCalendar && <script is:inline type="module" set:html={DAISY_CALENDAR_RUNTIME}></script>}
 </Base>
