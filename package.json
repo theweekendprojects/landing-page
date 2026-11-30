@@ -23,7 +23,7 @@
     "@emdash-cms/plugin-webhook-notifier": "^0.2.2",
     "@modelcontextprotocol/sdk": "^1.30.0",
     "@perkyzz/emvb": "1.5.1",
-    "@perkyzz/emvb-daisyui": "github:theweekendprojects/emvb-daisyui#b43720514a272812a98e72cd92face22417b7bf3",
+    "@perkyzz/emvb-daisyui": "github:theweekendprojects/emvb-daisyui#f102058e2b3869d773ab50bea50a5cc1bb83b358",
     "@tailwindcss/container-queries": "^0.1.1",
     "@theweekendprojects/emdash-puck-editor": "file:../emdash-puck-editor",
     "astro": "^7.0.0",
