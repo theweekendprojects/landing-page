@@ -136,12 +136,10 @@ export default defineConfig({
 			// set in Admin → Plugins → AI Search; no API token is stored.
 			plugins: [formsPlugin(), emdashSmtp(), betterAuthSettingsPlugin(), seoPlugin(), aiSearch(), privacyPlugin(), puckEditor(), emvb({
 				canvasCollections: ["pages"],
-				// The editor canvas is a sandboxed iframe, so it needs the daisyUI CSS by URL.
-				canvasStyles: ["/styles/emvb-daisyui.css"],
-				// daisyUI through the extension API only: blocks store `ext:daisyui/*`.
+				// daisyUI through EmVB's Extensions API: blocks store `ext:emvb-daisyui/*`. EmVB loads
+				// the extension's stylesheet and script itself, on pages that use it, in the editor
+				// canvas and in the HTML export.
 				extensions: [daisyUIExtension],
-				// The editor registers the extension through the adminEntry wrapper below.
-				adminEntry: "/src/emvb-admin.ts",
 			})],
 			sandboxed: [webhookNotifier],
 			sandboxRunner: sandbox(),

@@ -23,13 +23,8 @@ minimumReleaseAgeExclude:
   - emdash-ai-search
   # First-party privacy / consent plugin (we publish it); same rationale.
   - emdash-privacy
+  # EmVB 1.5.1 was published 2026-11-29T12:33Z; these two exact versions are exempt from the
+  # cooldown. Drop the entries once they are a day old. Only these versions, not the package.
+  - "@perkyzz/emvb@1.5.1"
+  - "@perkyzz/emvb-icons@1.5.1"
 blockExoticSubdeps: true
-
-# EmVB (our fork) is consumed from the local checkout for CF testing. Its packages depend on each
-# other via `workspace:*`, which only resolves inside EmVB's own workspace; force them to the
-# local source dirs here so the landing page can install them without that workspace.
-overrides:
-  "@perkyzz/emvb": "file:../emvb-daisyui/vendor/EmVB/packages/emvb"
-  "@perkyzz/emvb-daisyui": "file:../emvb-daisyui"
-  "@perkyzz/emvb-provider-api": "file:../emvb-daisyui/vendor/EmVB/packages/emvb-provider-api"
-  "@perkyzz/emvb-icons": "file:../emvb-daisyui/vendor/EmVB/packages/emvb-icons"
