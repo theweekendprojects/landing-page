@@ -23,8 +23,4 @@ minimumReleaseAgeExclude:
   - emdash-ai-search
   # First-party privacy / consent plugin (we publish it); same rationale.
   - emdash-privacy
-  # EmVB 1.5.1 was published 2026-11-29T12:33Z; these two exact versions are exempt from the
-  # cooldown. Drop the entries once they are a day old. Only these versions, not the package.
-  - "@perkyzz/emvb@1.5.1"
-  - "@perkyzz/emvb-icons@1.5.1"
 blockExoticSubdeps: true
